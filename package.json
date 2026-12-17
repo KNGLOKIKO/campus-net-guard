@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=20"},"name":"home-line-entry2","private":true,"scripts":{"start":"node server.js"},"type":"module"}

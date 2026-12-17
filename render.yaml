@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: home-line-entry2
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: HOME_CONFIG_JSON
+        sync: false
